@@ -1,12 +1,74 @@
-# React + Vite
+# todo-draggable
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+todo-draggable is a Kanban-style to-do application built with React and Vite. It allows users to create, organize, and manage tasks using draggable cards across customizable columns. The app supports priorities, task statistics, date utilities, and saves data locally for persistence. It features a modern UI using Tailwind CSS.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Drag-and-drop todo cards across columns (Kanban board)
+- Add, edit, and delete tasks with priority levels
+- LocalStorage support for persistent data
+- Date utilities: format time ago, due date, and statistics
+- Responsive design with Tailwind CSS
+- Quick start powered by Vite + React
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js (>= 14)
+- npm or yarn
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/iamasit07/todo-draggable.git
+cd todo-draggable
+```
+
+Install dependencies:
+
+```bash
+npm install
+# or
+yarn install
+```
+
+### Running the App
+
+Start the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+```
+![Preview](./public/todo-draggable.png)
+
+Open [http://localhost:5173](http://localhost:5173) in your browser.
+
+## Folder Structure
+
+- `src/` - Application source code
+  - `components/` - UI components
+  - `utils/` - Utility functions (date, data, etc.)
+  - `constants.js` - App-wide constants
+  - `App.jsx` - Main app logic
+- `public/` - Static assets
+- `index.html` - Entry HTML file
+
+## Technologies Used
+
+- React
+- Vite
+- Tailwind CSS
+- JavaScript (ES6+)
+
+## License
+
+This project is licensed under the MIT License.
+
+---
+
+Made by [@iamasit07](https://github.com/iamasit07)
