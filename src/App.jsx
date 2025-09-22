@@ -15,7 +15,6 @@ function App() {
     columnId: "",
   })
 
-  // Load todos from storage on component mount
   useEffect(() => {
     try {
       const loadedTodos = storage.getTodos()
@@ -27,7 +26,6 @@ function App() {
     }
   }, [])
 
-  // Save todos to storage whenever todos change
   useEffect(() => {
     if (todos.length > 0) {
       storage.saveTodos(todos)
